@@ -4142,3 +4142,59 @@ DEBUG - 2025-11-02 15:15:00 --> Session: Class initialized using 'CodeIgniter\Se
 DEBUG - 2025-11-02 15:15:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
 INFO - 2025-11-02 15:15:01 --> Successfully updated last_login for user ID: 1 to: 2025-11-02 23:15:01
 DEBUG - 2025-11-02 15:15:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:15:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:16:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-02 15:16:01 --> Successfully updated last_login for user ID: 1 to: 2025-11-02 23:16:01
+DEBUG - 2025-11-02 15:16:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:16:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:17:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-02 15:17:00 --> Successfully updated last_login for user ID: 1 to: 2025-11-02 23:17:00
+DEBUG - 2025-11-02 15:17:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:19:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:19:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-02 15:19:35 --> Successfully updated last_login for user ID: 1 to: 2025-11-02 23:19:35
+INFO - 2025-11-02 15:19:35 --> Login successful for user: admin (ID: 1)
+DEBUG - 2025-11-02 15:19:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:19:35 --> getCurrentUser - User ID: 1, Profile image: NULL
+DEBUG - 2025-11-02 15:19:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-02 15:19:37 --> Successfully updated last_login for user ID: 1 to: 2025-11-02 23:19:37
+DEBUG - 2025-11-02 15:20:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:20:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:20:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-02 15:20:38 --> Successfully updated last_login for user ID: 1 to: 2025-11-02 23:20:38
+DEBUG - 2025-11-02 15:21:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:21:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:21:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-02 15:21:38 --> Successfully updated last_login for user ID: 1 to: 2025-11-02 23:21:38
+DEBUG - 2025-11-02 15:22:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:22:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:22:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-02 15:22:38 --> Successfully updated last_login for user ID: 1 to: 2025-11-02 23:22:38
+DEBUG - 2025-11-02 15:23:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-02 15:23:38 --> Successfully updated last_login for user ID: 1 to: 2025-11-02 23:23:38
+DEBUG - 2025-11-02 15:23:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:24:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:24:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:24:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-02 15:24:38 --> Successfully updated last_login for user ID: 1 to: 2025-11-02 23:24:38
+DEBUG - 2025-11-02 15:25:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-02 15:25:37 --> Successfully updated last_login for user ID: 1 to: 2025-11-02 23:25:37
+DEBUG - 2025-11-02 15:25:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:26:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:26:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-02 15:26:41 --> Successfully updated last_login for user ID: 1 to: 2025-11-02 23:26:41
+DEBUG - 2025-11-02 15:27:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:27:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-02 15:27:41 --> Successfully updated last_login for user ID: 1 to: 2025-11-02 23:27:41
+DEBUG - 2025-11-02 15:28:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:28:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-02 15:28:41 --> Successfully updated last_login for user ID: 1 to: 2025-11-02 23:28:41
+DEBUG - 2025-11-02 15:29:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:29:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-02 15:29:41 --> Successfully updated last_login for user ID: 1 to: 2025-11-02 23:29:41
+DEBUG - 2025-11-02 15:30:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:30:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-02 15:30:41 --> Successfully updated last_login for user ID: 1 to: 2025-11-02 23:30:41
+DEBUG - 2025-11-02 15:31:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-02 15:31:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-02 15:31:41 --> Successfully updated last_login for user ID: 1 to: 2025-11-02 23:31:41
